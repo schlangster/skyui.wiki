@@ -9,7 +9,7 @@ Please download and install the SDK that matches the SkyUI version you're using 
 * [SkyUI SDK 5.0](https://drive.google.com/file/d/0B4iEH8ar3jtxQjVwZEYxTWw5TEk/view?usp=sharing) (July 14, 2015)
 * [SkyUI SDK 4.1](https://docs.google.com/file/d/0B4iEH8ar3jtxZDFtT1FHZVMzOGc/edit?usp=sharing) (June 24, 2013)
 * [SkyUI SDK 3.4](https://docs.google.com/file/d/0B4iEH8ar3jtxNUl6U0oybXRqS2c/edit?usp=sharing) (March 14, 2013)
-* [SkyUI SDK 3.1](https://docs.google.com/open?id=0B4iEH8ar3jtxZHFLVzB2VTNqekE) (January 8th 2013)
+* [SkyUI SDK 3.1](https://drive.google.com/file/d/0B4iEH8ar3jtxZHFLVzB2VTNqekE/view?usp=sharing&resourcekey=0-ESEbCny-Pf8yQQPE1KbQpA) (January 8th 2013)
 
 
 
